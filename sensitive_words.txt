@@ -1,0 +1,34 @@
+# Sensitive words for content moderation
+# One word per line, case insensitive
+
+# Legal/Fraud related
+fraud
+scam
+illegal
+lawsuit
+court
+police
+legal action
+breach of contract
+copyright claim
+intellectual property
+
+# Inappropriate content
+drug
+weapon
+violence
+hate
+discrimination
+adult
+sexual
+porn
+gambling
+casino
+
+# Business sensitive
+exclusive contract
+non compete
+liability waiver
+damages claim
+
+# Add more words as needed
